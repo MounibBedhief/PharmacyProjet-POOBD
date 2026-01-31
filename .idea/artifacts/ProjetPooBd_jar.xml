@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ProjetPooBd:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/ProjetPooBd_jar</output-path>
+    <root id="archive" name="ProjetPooBd.jar">
+      <element id="module-output" name="ProjetPooBd" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
